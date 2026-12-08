@@ -6,7 +6,7 @@
 
 **Leveraging Selenium for Web Scraping in Criminal Investigations** explored browser automation, email input validation, concurrent task execution, and structured presentation of results in an investigative research context.
 
-This repository documents the academic work and its engineering contributions. The original `Email_Check.py` prototype is retained separately, because its live integrations interact with third-party authentication and recovery services. The working public portfolio adaptation can be found on the [`demo` branch](../../tree/demo). The portfolio application is not the original research code.
+This `main` branch contains my [original `Email_Check.py` academic prototype](./Email_Check.py). It explores real-world browser workflows as research, but external service interfaces, behavior, and compatibility may have changed since the project was developed. The code is an experimental prototype, not a validated or production-ready investigative tool. The separate, AI-assisted [portfolio `demo` branch](../../tree/demo) uses fictional records and local fixtures; it is not the original research implementation.
 
 ## My contributions
 
@@ -57,9 +57,29 @@ I welcome issues, suggestions and pull requests to improve the **public, control
 
 Contributions should not bypass CAPTCHA, conceal account-owner alerts or enumerate real user registrations without authorization.
 
-## Run the public demonstration
+## Original research implementation
 
-Select the [`demo` branch](../../tree/demo) to find the runnable `app.py`, dependencies and the precise setup instructions. `selenium_demo.py` is an optional local exercise, not my original research project.
+The original Streamlit application entry point is **[`Email_Check.py`](./Email_Check.py)**, not `selenium_demo.py`. Its dependencies are listed in `requirements.txt`. It was developed as an academic research prototype and **has not been verified to work with present-day third-party services**.
+
+For local setup on Windows using Python 3.11:
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+In an explicitly authorized research or testing environment, its Streamlit entry point is:
+
+```powershell
+python -m streamlit run Email_Check.py
+```
+
+**Important:** Only test with identities and systems you control or are specifically authorized to assess. The prototype interacts with account-related forms that may trigger notifications or security challenges. Do not use it to enumerate real people's accounts or circumvent website protections. Results should not be treated as evidence of account registration without independent validation. The older `validate-email-address` dependency may require maintenance or replacement for newer Python environments.
+
+## Run the separate public-safe demonstration
+
+Select the [`demo` branch](../../tree/demo) for the runnable fictional-data `app.py`, its test fixtures, and the portfolio CI workflow. `selenium_demo.py` is an optional local exercise from the portfolio adaptation, **not the original research project**.
 
 ## Academic presentation
 
