@@ -1,0 +1,27 @@
+# Virtual environments and dependencies
+Email/
+.venv/
+venv/
+env/
+# Python caches and build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+# Credentials and personal settings
+.env
+.env.*
+.streamlit/secrets.toml
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local outputs and original archive/source
+sample_results.csv
+*.db
+*.zip
+Email.py
+Email_Checker.py
